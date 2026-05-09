@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+langgraph
+langchain-anthropic
+langchain-core
+scikit-learn
+pandas
+numpy
+imbalanced-learn 

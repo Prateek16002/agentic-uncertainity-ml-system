@@ -1,0 +1,15 @@
+[
+  {
+    "iteration": 1,
+    "timestamp": "2026-05-10T02:52:04.570078",
+    "config": {
+      "model": "logistic_regression",
+      "max_iter": 1000
+    },
+    "metrics": {
+      "accuracy": 1.0
+    },
+    "confidence": 0.894,
+    "status": "evaluating"
+  }
+]
